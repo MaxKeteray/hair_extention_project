@@ -1,0 +1,18 @@
+:root{
+    --color-ivory: #FBF8F2;
+    --color-sand: #EDE5D9;
+    --color-espresso: #382C26;
+    --color-taupe: #75685F;
+
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../fonts/Cormorant-Garamond/cormorant-garamond-variable-font_wght.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+}
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}

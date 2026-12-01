@@ -1,0 +1,32 @@
+.site-header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1px 20px;
+    background-color: var(--color-ivory);
+}
+header {
+    font-family: 'Cormorant Garamond', serif;
+    
+}
+.logo-container {
+    display: flex;
+    flex-direction: column;
+}
+.site-logo {
+    font-size: 36px;
+    text-decoration: none;
+    color: inherit;
+    color: var(--color-espresso);
+    font-weight: 700;
+}
+
+.site-sub-logo {
+    font-size: 17px;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+    color: var(--color-espresso);
+    font-weight: 400;
+}
