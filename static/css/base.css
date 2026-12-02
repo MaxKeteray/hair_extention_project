@@ -1,18 +1,42 @@
-:root{
-    --color-ivory: #FBF8F2;
-    --color-sand: #EDE5D9;
-    --color-espresso: #382C26;
-    --color-taupe: #75685F;
-
-}
 @font-face {
   font-family: "Cormorant Garamond";
   src: url("../fonts/Cormorant-Garamond/cormorant-garamond-variable-font_wght.woff2") format("woff2");
   font-weight: 300 700;
   font-style: normal;
 }
-html, body {
-    width: 100%;
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/Inter/inter-variable-font-opsz-wght.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+}
+
+:root{
+    --color-ivory: #FBF8F2;
+    --color-sand: #EDE5D9;
+    --color-espresso: #382C26;
+    --color-taupe: #75685F;
+    --color-light: #DED3C6;
+    --font-heading: 'Cormorant Garamond', serif;
+    --font-body: 'Inter', sans-serif;
+
+}
+
+html, body{
     margin: 0;
     padding: 0;
+    min-height: 100%;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+:focus-visible {
+    outline: 2px solid var(--color-espresso);
+    outline-offset: 4px;
+}
+main {
+    flex: 1;
 }

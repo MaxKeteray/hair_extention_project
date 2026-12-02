@@ -1,32 +1,187 @@
 .site-header {
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1px 20px;
+    padding: 24px 80px;
     background-color: var(--color-ivory);
 }
-header {
-    font-family: 'Cormorant Garamond', serif;
-    
-}
+
 .logo-container {
     display: flex;
     flex-direction: column;
+    font-family: var(--font-heading);
+    text-align: center;
 }
 .site-logo {
-    font-size: 36px;
+    font-size: 32px;
     text-decoration: none;
-    color: inherit;
-    color: var(--color-espresso);
-    font-weight: 700;
-}
-
-.site-sub-logo {
-    font-size: 17px;
-    align-items: center;
-    text-decoration: none;
-    color: inherit;
     color: var(--color-espresso);
     font-weight: 400;
+    line-height: 1.08;
+}
+.site-sub-logo {
+    font-size: 8px;
+    text-decoration: none;
+    color: var(--color-espresso);
+    font-weight: 400;
+    line-height: 1.55;
+    letter-spacing: 4px;
+    font-family: var(--font-body);
+}
+
+.site-nav{
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.55;
+    display: flex;
+    gap: 32px;
+    
+    letter-spacing: 0;
+}
+.header-elem{
+    text-decoration: none;
+    color: var(--color-espresso);
+}
+.header-elem:hover{
+    color: var(--color-taupe);
+}
+
+.book-button{
+    background-color: var(--color-espresso);
+    font-family: var(--font-body);
+    text-decoration: none;
+    color: var(--color-ivory);
+
+    padding: 16px 24px;
+    border-radius: 3px;
+
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.55;
+    letter-spacing: 0;
+}
+.book-button:hover{
+    
+    background-color: var(--color-taupe);
+}
+
+.menu-toggle {
+    background-color: var(--color-ivory);
+    color: var(--color-espresso);
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 16px 24px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    line-height: 1.55;
+}
+
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 35vh;
+    height: 100vh;
+    padding: 100px 30px 30px;
+    box-sizing: border-box;
+    z-index: 1000;
+    transform: translateX(100%);
+    transition: transform 0.4s ease;
+    background-color: var(--color-ivory);
+    color: var(--color-espresso);
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;   
+    font-family: var(--font-body);
+}
+.mobile-menu.active {
+    transform: translateX(0);
+}
+.mobile-menu nav {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    
+}
+.menu-elem{
+    text-decoration: none;
+    font-size: 16px;
+    color: var(--color-espresso);
+}
+.book-menu{
+    background-color: var(--color-espresso);
+    text-decoration: none;
+    color: var(--color-ivory);
+
+    padding: 16px 24px;
+    border-radius: 3px;
+
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.55;
+    letter-spacing: 0;
+}
+.mobile-menu .book-menu {
+    margin-top: auto;
+}
+
+.menu-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease, visibility 0.4s ease;
+    z-index: 999;
+}
+.menu-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.menu-toggle,
+.mobile-menu,
+.menu-overlay {
+    display: none;
+}
+/* Tablets */
+@media (max-width: 1024px) {
+.site-header {
+    padding: 20px 40px;
+}
+.mobile-menu{
+    display: flex;
+}
+.menu-overlay {
+    display: block;
+}
+.menu-toggle{
+    display: block;
+    
+}
+.site-nav,
+.site-header > .book-button {
+    display: none;
+}
+
+}
+
+
+
+/* Mobile */
+@media (max-width: 768px) {
+.site-header {
+    padding: 16px 24px;
+}
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+.site-header {
+    padding: 12px 16px;
+}
+
 }

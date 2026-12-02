@@ -1,22 +1,29 @@
 {% load static %}
-    <footer> 
-        <div>
-            <span> Adel's</span>
-            <span> Luxury hair</span>
+    <footer class="site-footer"> 
+        <div class="logo-f-container">
+            <span class="site-f-logo"> Adel</span>
+            <span class="site-f-sub-logo"> Волосся, що підкреслює тебе.</span>
         </div>
-        <div>
-            <h3>Приватна студія</h3>
-            <address>lalalaland</address>
-            <p>grafic roboti</p>
+        <div class="second-f-column">
+            <a class="second-f-column-h">Приватна студія</a>
+            <address>м.Львів, вул. Степана Бандери 135Б</address>
+            <p>Понеділок-Субота · По запису</p>
         </div>
-        <div>
-            <h3>Контакти</h3>
-            <a href="mailto:hello@hello.com">hello@hello.com</a>
-            <a href="tel:+38000000000">+38000000000</a>
-            <a href="https://instagram.com/some_account" target="_blank" rel="noopener noreferrer">Instagram</a>
-
+        <div class="third-f-column">
+            <a class="third-f-column-h">Контакти</a>
+            <a class="link-item" href="mailto:hello@hello.com">hello@hello.com</a>
+            <div class="contact-links">
+                <a class="link-item" href="tel:+38000000000">+38000000000</a>
+                <a class="under-f-elem" >·</a>
+                <a class="link-item" href="https://instagram.com/adel.lux.hair" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+            </div>
         </div>
-        <p>© {% now "Y" %} Adel's Luxury Hair</p>
-        <a href="#">Privacy</a>
-        <a href="#">Політика бронювання</a>
+        
     </footer>
+    <div class="under-footer">
+        <p>© {% now "Y" %} Adel's Luxury Hair</p>
+        <a class="under-f-elem" >·</a>
+        <a class="under-f-elem" href="#">Privacy</a>
+        <a class="under-f-elem" >·</a>
+        <a class="under-f-elem" href="#">Політика бронювання</a>
+    </div>

@@ -9,15 +9,18 @@
     <title>Adel's Luxury Hair</title>
     <link rel="stylesheet" href="{% static 'css/base.css' %}">
     <link rel="stylesheet" href="{% static 'css/header.css' %}">
+    <link rel="stylesheet" href="{% static 'css/footer.css' %}">
 </head>
     <body>
     {% include 'partials/header.html' %}
+    <main>
         {% block content %}
 
         {% endblock %}
+    </main>
     {% include 'partials/footer.html' %}
 
 
-
+<script src="{% static 'js/header.js' %}"></script>
 </body>
 </html>
