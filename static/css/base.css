@@ -32,9 +32,12 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    font-family: var(--font-body);
+    color: var(--color-espresso);
+    background-color: var(--color-ivory);
 }
 :focus-visible {
-    outline: 2px solid var(--color-espresso);
+    outline: 2px solid currentColor;
     outline-offset: 4px;
 }
 main {
