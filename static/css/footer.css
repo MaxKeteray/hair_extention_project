@@ -1,0 +1,117 @@
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 24px 80px;
+    background-color: var(--color-espresso);
+    color: var(--color-ivory);
+    font-family: var(--font-heading);
+}
+.logo-f-container {
+    display: flex;
+    flex-direction: column;
+    font-family: var(--font-heading);
+    text-align: left;
+}
+.site-f-logo {
+    font-size: 36px;
+    text-decoration: none;
+    font-weight: 400;
+    line-height: 1.08;
+}
+.site-f-sub-logo {
+    font-size: 14px;
+    text-decoration: none;
+    font-weight: 400;
+    line-height: 1.55;
+    font-family: var(--font-body);
+}
+.second-f-column{
+    font-family: var(--font-body);
+    display: flex;
+    flex-direction: column;
+    line-height: 1.55;
+    font-size: 11px;
+    gap: 5px;
+}
+.second-f-column-h{
+    font-weight: 300;
+    font-size: 13px;
+    color: var(--color-light);
+}
+
+.third-f-column{
+    font-family: var(--font-body);
+    line-height: 1.55;
+    font-size: 11px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.third-f-column-h{
+    font-weight: 300;
+    font-size: 13px;
+    color: var(--color-light);
+}
+.contact-links{
+    display: flex;
+    gap: 5px;
+}
+.link-item {
+    text-decoration: none;
+    color: inherit;
+}
+
+.under-footer{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 24px 80px;
+    background-color: var(--color-espresso);
+    color: var(--color-ivory);
+    font-family: var(--font-heading);
+}
+.under-f-elem{
+    text-decoration: none;
+    color: var(--color-ivory);
+}
+
+
+/* Tablets */
+@media (max-width: 1024px) {
+    .site-footer {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        padding: 32px 40px;
+    }
+    .under-footer {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 10px;
+        padding: 32px 40px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .site-footer {
+        padding: 28px 24px;
+    }
+    .under-footer {
+        padding: 28px 24px;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+    .site-footer {
+        padding: 24px 16px;
+    }
+    .under-footer {
+        padding: 24px 16px;
+    }
+}
