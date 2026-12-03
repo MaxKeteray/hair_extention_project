@@ -1,5 +1,18 @@
-{% extends 'base.html' %}
 
+{% extends 'base.html' %}
+{% load static %}
 {% block content %}
-<h1>GOLOVNA</h1>
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+    <div class="hero">
+        <div class="hero-text">
+            <span class="hero-text-span">LONDON · PRIVATE HAIR EXTENSION STUDIO</span>
+            <h1 class="hero-text-h1">Beautiful hair. <br>Entirely you.</h1>
+            <span class="hero-bio-span">Bespoke extensions, effortless confidence. <br> I’m Sofia — your specialist in natural-looking length, volume and a little everyday luxury</span>
+            <a class="book-button-home-header" href="#">Забронювати</a>
+            <span class="hero-text2-span">A personal consultation. A seamless result.</span>
+        </div>
+        <div class="hero-image">
+            <img class="hero-img" src="{% static 'img/hero-img.png' %}" alt="logo">
+        </div>
+    </div>
 {% endblock %}

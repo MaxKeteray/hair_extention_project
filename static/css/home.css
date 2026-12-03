@@ -1,0 +1,66 @@
+.hero{
+    display: flex;
+    height: 650px;
+}
+.hero-text{
+    flex: 1;
+    background-color: var(--color-sand);
+    padding: 100px 80px;
+    gap: 24px;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+.hero-image{
+    flex: 1;
+    align-items: stretch;
+    display: block;
+    min-width: 0;
+
+}
+.hero-img{
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+.hero-text-span{
+    font-size: 10px;
+    line-height: 1.6;
+    letter-spacing: 1.6px;
+    color: var(--color-taupe);
+}
+.hero-text-h1{
+    font-family: var(--font-heading);
+    font-size: 80px;
+    line-height: 1.06;
+    letter-spacing: 0px;
+    font-weight: 400;
+    margin: 0;
+}
+.hero-bio-span{
+    font-size: 17px;
+    line-height: 1.6;
+    letter-spacing: 0px;
+    color: var(--color-taupe);
+}
+.book-button-home-header{
+
+    background-color: var(--color-espresso);
+    font-family: var(--font-body);
+    text-decoration: none;
+    color: var(--color-ivory);
+    padding: 16px 24px;
+    border-radius: 3px;
+    align-self: flex-start; 
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.55;
+    letter-spacing: 0;
+}
+
+.hero-text2-span{
+    font-size: 12px;
+    line-height: 1.6;
+    letter-spacing: 0px;
+    color: var(--color-taupe);
+}
