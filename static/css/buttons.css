@@ -1,0 +1,14 @@
+.book-button{
+    background-color: var(--color-espresso);
+    font-family: var(--font-body);
+    text-decoration: none;
+    color: var(--color-ivory);
+    padding: 16px 24px;
+    border-radius: 3px;
+    align-self: flex-start;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.55;
+    letter-spacing: 0;
+    margin-top: auto;
+}

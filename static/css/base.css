@@ -21,6 +21,7 @@
     --color-border: #D9CFC1;
     --font-heading: 'Cormorant Garamond', serif;
     --font-body: 'Inter', sans-serif;
+    --gutter: 80px;
 
 }
 
@@ -43,4 +44,16 @@ body {
 }
 main {
     flex: 1;
+}
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+.container {
+    max-width: 1440px;
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+}
+
+.section {
+    padding-block: 80px;
 }

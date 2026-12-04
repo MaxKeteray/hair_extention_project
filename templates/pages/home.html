@@ -1,70 +1,132 @@
-
 {% extends 'base.html' %}
+
 {% load static %}
 {% block content %}
     <link rel="stylesheet" href="{% static 'css/home.css' %}">
-
+    <link rel="stylesheet" href="{% static 'css/buttons.css' %}">
+    <!-- HERO: на всю ширину, без контейнера (фото до правого краю) -->
     <div class="hero-block">
         <div class="hero-text">
             <span class="base-text-span">LONDON · PRIVATE HAIR EXTENSION STUDIO</span>
             <h1 class="hero-text-h1">Beautiful hair. <br>Entirely you.</h1>
             <span class="hero-bio-span">Bespoke extensions, effortless confidence. <br> I’m Sofia — your specialist in natural-looking length, volume and a little everyday luxury</span>
-            <a class="book-button-home-header" href="#">Забронювати</a>
+            <a class="book-button" href="#">Забронювати</a>
             <span class="hero-text-span">A personal consultation. A seamless result.</span>
         </div>
         <div class="hero-image">
             <img class="hero-img" src="{% static 'img/hero-img.png' %}" alt="logo">
         </div>
     </div>
+
+    <!-- СМУЖКА ПЕРЕВАГ: фон на зовнішньому шарі, вміст у контейнері -->
     <div class="under-hero">
-        <span>—  100% premium human hair</span>
-        <span>—  Invisible, natural-looking blends</span>
-        <span>—  One-to-one specialist care</span>
-    </div>
-
-    <div class="services-block">
-        <span class="base-text-span">THE ART OF A PERFECT BLEND</span>
-        <h2 class="base-h2">A little length. A lot of confidence.</h2>
-        <div class="services-grid">
-            <div class="service-item">
-                <h3 class="service-item-h3">Invisible extensions</h3>
-                <p class="service-item-p">Discreet bonds and a bespoke colour blend for beautifully natural length.</p>
-                <span class="service-prise">From £350 · 2–3 hours</span>
-                <a class="service-explore" href="#">Explore service  →</a>
-            </div>
-            <div class="service-item">
-                <h3 class="service-item-h3">Volume enhancement</h3>
-                <p class="service-item-p">Thoughtful fullness, exactly where you need it. Light, soft and undetectable.</p>
-                <span class="service-prise">From £180 · 1–2 hours</span>
-                <a class="service-explore" href="#">Explore service  →</a>
-            </div>
-            <div class="service-item">
-                <h3 class="service-item-h3">Maintenance & refit</h3>
-                <p class="service-item-p">Expert removal, care and repositioning to keep your extensions feeling beautiful.</p>
-                <span class="service-prise">From £120 · 1 hour</span>
-                <a class="service-explore" href="#">Explore service  →</a>
-            </div>
-            <a class="block-explore" href="#">Explore all services & pricing  →</a>
+        <div class="container under-hero-inner">
+            <span>—  100% premium human hair</span>
+            <span>—  Invisible, natural-looking blends</span>
+            <span>—  One-to-one specialist care</span>
         </div>
     </div>
 
-    <div class="portfolio-block">
-        <span class ="base-text-span" >REAL HAIR. BEAUTIFUL POSSIBILITIES.</span>
-        <h2 class="base-h2">The transformation edit</h2>
-        <div class="portfolio-grid">
-            <div class="portfolio-item">
-                <img class="portfolio-img" src="{% static 'img/portfolio-img1.jpg' %}" alt="portfolio-img1">
-                <span class="portfolio-disc">Soft blonde · Tape-in extensions</span>
-            </div>
-            <div class="portfolio-item">
-                <img class="portfolio-img" src="{% static 'img/portfolio-img2.jpg' %}" alt="portfolio-img2">
-                <span class="portfolio-disc">Espresso gloss · Keratin bonds</span>
-            </div>
-            <div class="portfolio-item">
-                <img class="portfolio-img" src="{% static 'img/portfolio-img3.jpg' %}" alt="portfolio-img3">
-                <span class="portfolio-disc">Copper warmth · Volume & length</span>
+    <!-- ПОСЛУГИ -->
+    <section class="section">
+        <div class="container">
+            <div class="services-block">
+                <span class="base-text-span">THE ART OF A PERFECT BLEND</span>
+                <h2 class="base-h2">A little length. A lot of confidence.</h2>
+                <div class="services-grid">
+                    <div class="service-item">
+                        <h3 class="service-item-h3">Invisible extensions</h3>
+                        <p class="service-item-p">Discreet bonds and a bespoke colour blend for beautifully natural length.</p>
+                        <span class="service-prise">From £350 · 2–3 hours</span>
+                        <a class="service-explore" href="#">Explore service  →</a>
+                    </div>
+                    <div class="service-item">
+                        <h3 class="service-item-h3">Volume enhancement</h3>
+                        <p class="service-item-p">Thoughtful fullness, exactly where you need it. Light, soft and undetectable.</p>
+                        <span class="service-prise">From £180 · 1–2 hours</span>
+                        <a class="service-explore" href="#">Explore service  →</a>
+                    </div>
+                    <div class="service-item">
+                        <h3 class="service-item-h3">Maintenance & refit</h3>
+                        <p class="service-item-p">Expert removal, care and repositioning to keep your extensions feeling beautiful.</p>
+                        <span class="service-prise">From £120 · 1 hour</span>
+                        <a class="service-explore" href="#">Explore service  →</a>
+                    </div>
+                </div>
+                <a class="block-explore" href="#">Explore all services & pricing  →</a>
             </div>
         </div>
-        <a class="block-explore" href="#">View the full portfolio  →</a>
-    </div>
+    </section>
+
+    <section class="section section--sand">
+        <div class="container">
+            <div class="portfolio-block">
+                <span class="base-text-span">REAL HAIR. BEAUTIFUL POSSIBILITIES.</span>
+                <h2 class="base-h2">The transformation edit</h2>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <img class="portfolio-img" src="{% static 'img/portfolio-img1.jpg' %}" alt="portfolio-img1">
+                        <span class="portfolio-disc">Soft blonde · Tape-in extensions</span>
+                    </div>
+                    <div class="portfolio-item">
+                        <img class="portfolio-img" src="{% static 'img/portfolio-img2.jpg' %}" alt="portfolio-img2">
+                        <span class="portfolio-disc">Espresso gloss · Keratin bonds</span>
+                    </div>
+                    <div class="portfolio-item">
+                        <img class="portfolio-img" src="{% static 'img/portfolio-img3.jpg' %}" alt="portfolio-img3">
+                        <span class="portfolio-disc">Copper warmth · Volume & length</span>
+                    </div>
+                </div>
+                <a class="block-explore" href="#">View the full portfolio  →</a>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="section">
+        <div class="container">
+            <div class="bio-block">
+                <div class="bio-image">
+                    <img class="bio-img" src="{% static 'img/bio-img.jpg' %}" alt="logo">
+                </div>
+                <div class="bio-text">
+                    <span class="base-text-span">YOUR HAIR, IN CARING HANDS</span>
+                    <h2 class="base-h2">An eye for detail.<br>A passion for you.</h2>
+                    <span class="bio-span">I’m Sofia Bennett, a hair extension specialist with over 10 years of experience.
+                        I believe the most beautiful extensions are the ones nobody knows you’re wearing.</span>
+                    <span class="bio-span">Every appointment is personal, unhurried and designed around your hair, your lifestyle and your confidence.</span>
+                    <a class="block-explore" href="#">Meet your specialist  →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section--sand">
+        <div class="container">
+            <div class="reviews-block">
+                <span class="base-text-span">KIND WORDS</span>
+                <h2 class="base-h2">“I’ve never felt more like myself. The blend is so natural — even my closest friends couldn’t tell.”</h2>
+                <span class="review-author">★★★★★   Charlotte M. · Invisible extensions</span>
+                <span class="review-content">“Sofia listened to exactly what I wanted. Beautiful hair and such a calming experience.”</span>
+                <span class="second-review-author">★★★★★   Amelia R. · Volume enhancement</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="motivating-block">
+                <div class="motivating-text">
+                <span class="base-text-span">YOUR NEXT CHAPTER STARTS HERE</span>
+                <h2 class="base-h2">Let’s find your perfect blend.</h2>
+                <span class="motivating-address">24 Willow Lane, London W1 Tuesday–Saturday · By appointment only hello@elanhairstudio.co.uk · +44 7700 900 123</span>
+                <a class="book-button" href="#">Забронювати</a>
+                <span class="appoint">Appointments are confirmed personally by Sofia.</span>
+                </div>
+                <div class="motivating-image">
+                    <img class="motivating-img" src="{% static 'img/motivating-img.jpg' %}" alt="logo">
+                </div>
+            </div>
+        </div>
+    </section>
 {% endblock %}

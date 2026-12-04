@@ -30,12 +30,11 @@
 }
 
 .site-nav{
-    font-family: var(--font-body);
     font-size: 13px;
     font-weight: 400;
     line-height: 1.55;
     display: flex;
-    gap: 32px;
+    gap: 30px;
     
     letter-spacing: 0;
 }
@@ -47,20 +46,6 @@
     color: var(--color-taupe);
 }
 
-.book-button{
-    background-color: var(--color-espresso);
-    font-family: var(--font-body);
-    text-decoration: none;
-    color: var(--color-ivory);
-
-    padding: 16px 24px;
-    border-radius: 3px;
-
-    font-size: 14px;
-    font-weight: 500;
-    line-height: 1.55;
-    letter-spacing: 0;
-}
 .book-button:hover{
     
     background-color: var(--color-taupe);

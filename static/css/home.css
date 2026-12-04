@@ -4,23 +4,27 @@
 }
 .hero-text{
     flex: 1;
-    padding: 100px 80px;
-    gap: 24px;
+    min-width: 0;
     display: flex;
     flex-direction: column;
-    min-width: 0;
+    gap: 24px;
+    padding-block: 100px;
+    padding-right: 80px;
+    padding-left: 80px;    
+}
+.section--sand{
+    background-color: var(--color-sand);
 }
 .hero-image{
     flex: 1;
-    align-items: stretch;
-    display: block;
+    max-width: 720px;
     min-width: 0;
     aspect-ratio: 720 / 650;
-
 }
 .hero-img{
     width: 100%;
     height: 100%;
+    display: block;
     object-fit: fill;
 }
 .base-text-span{
@@ -43,46 +47,31 @@
     letter-spacing: 0px;
     color: var(--color-taupe);
 }
-.book-button-home-header{
 
-    background-color: var(--color-espresso);
-    font-family: var(--font-body);
-    text-decoration: none;
-    color: var(--color-ivory);
-    padding: 16px 24px;
-    border-radius: 3px;
-    align-self: flex-start; 
-    font-size: 14px;
-    font-weight: 500;
-    line-height: 1.55;
-    letter-spacing: 0;
-    margin-top: auto;
-}
-
-.hero-text2-span{
+.hero-text-span{
     font-size: 12px;
     line-height: 1.6;
     letter-spacing: 0px;
     color: var(--color-taupe);
 }
+
 .under-hero{
-    display: flex;
-    justify-content: space-between;
-    padding: 28px 80px;
     background-color: var(--color-ivory);
+    padding-block: 28px;
     line-height: 1.6;
     font-size: 13px;
     letter-spacing: 0px;
+}
+.under-hero-inner{
+    display: flex;
+    justify-content: space-between;
 }
 
 .services-block{
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    margin: 80px 80px;
     gap: 32px;
 }
-
 .base-h2{
     font-family: var(--font-heading);
     font-size: 52px;
@@ -113,27 +102,28 @@
     font-size: 30px;
     line-height: 1.08;
     margin: 0;
-
 }
 .service-item-p{
     color: var(--color-taupe);
+}
+.service-explore{
+    text-decoration: none;
+    color: var(--color-espresso);
 }
 .block-explore{
     text-decoration: none;
     color: var(--color-espresso);
 }
+
 .portfolio-block{
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    background-color: var(--color-sand);
-    padding: 80px 80px;
     gap: 32px;
 }
 .portfolio-grid{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
 }
 .portfolio-item{
     display: flex;
@@ -151,4 +141,93 @@
     font-size: 14px;
     line-height: 1.6;
     letter-spacing: 0px;
+}
+
+.bio-block{
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+.bio-image{
+    flex: 0 1 520px;
+    min-width: 0;
+}
+.bio-img{
+    width: 100%;
+    display: block;
+    aspect-ratio: 520 / 510;
+    object-fit: cover;
+}
+.bio-text{
+    flex: 1;
+    min-width: 0;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.bio-span{
+    font-size: 16px;
+    line-height: 1.6;
+    letter-spacing: 0px;
+    color: var(--color-taupe);
+}
+
+.reviews-block{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.reviews-author{
+    font-size: 13px;
+    line-height: 1.6;
+    letter-spacing: 0px;
+}
+.review-content{
+    font-size: 14px;
+    line-height: 1.6;
+    letter-spacing: 0px;
+    color: var(--color-taupe);
+}
+.second-review-author{
+    font-size: 14px;
+    line-height: 1.6;
+    letter-spacing: 0px;
+    color: var(--color-taupe);
+}
+
+.motivating-block{
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+.motivating-image{
+    flex: 0 1 520px;
+    min-width: 0;
+}
+.motivating-img{
+    width: 100%;
+    display: block;
+    aspect-ratio: 600 / 380;
+    object-fit: cover;
+}
+.motivating-text{
+    flex: 1;
+    min-width: 0;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.motivating-address{
+    font-size: 14px;
+    line-height: 1.6;
+    letter-spacing: 0px;
+    color: var(--color-taupe);
+}
+.appoint{
+    font-size: 12px;
+    line-height: 1.6;
+    letter-spacing: 0px;
+    color: var(--color-taupe);
 }
