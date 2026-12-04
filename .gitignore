@@ -92,7 +92,7 @@ ipython_config.py
 # Docker
 .docker/
 *.pid
-docker-compose.override.yml
+
 
 # OS
 .DS_Store

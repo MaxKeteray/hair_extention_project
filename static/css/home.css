@@ -1,10 +1,9 @@
-.hero{
+.hero-block{
     display: flex;
-    height: 650px;
+    background-color: var(--color-sand);
 }
 .hero-text{
     flex: 1;
-    background-color: var(--color-sand);
     padding: 100px 80px;
     gap: 24px;
     display: flex;
@@ -16,6 +15,7 @@
     align-items: stretch;
     display: block;
     min-width: 0;
+    aspect-ratio: 720 / 650;
 
 }
 .hero-img{
@@ -23,7 +23,7 @@
     height: 100%;
     object-fit: fill;
 }
-.hero-text-span{
+.base-text-span{
     font-size: 10px;
     line-height: 1.6;
     letter-spacing: 1.6px;
@@ -56,6 +56,7 @@
     font-weight: 500;
     line-height: 1.55;
     letter-spacing: 0;
+    margin-top: auto;
 }
 
 .hero-text2-span{
@@ -63,4 +64,91 @@
     line-height: 1.6;
     letter-spacing: 0px;
     color: var(--color-taupe);
+}
+.under-hero{
+    display: flex;
+    justify-content: space-between;
+    padding: 28px 80px;
+    background-color: var(--color-ivory);
+    line-height: 1.6;
+    font-size: 13px;
+    letter-spacing: 0px;
+}
+
+.services-block{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 80px 80px;
+    gap: 32px;
+}
+
+.base-h2{
+    font-family: var(--font-heading);
+    font-size: 52px;
+    line-height: 1.08;
+    letter-spacing: 0px;
+    font-weight: 300;
+    margin: 0;
+}
+.services-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+.service-item{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    border: 1px solid var(--color-border);
+    padding: 28px;
+    margin: 0;
+    letter-spacing: 0px;
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 1.55;
+}
+.service-item-h3{
+    font-family: var(--font-heading);
+    font-size: 30px;
+    line-height: 1.08;
+    margin: 0;
+
+}
+.service-item-p{
+    color: var(--color-taupe);
+}
+.block-explore{
+    text-decoration: none;
+    color: var(--color-espresso);
+}
+.portfolio-block{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: var(--color-sand);
+    padding: 80px 80px;
+    gap: 32px;
+}
+.portfolio-grid{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.portfolio-item{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.portfolio-img {
+    width: 100%;
+    display: block;
+    aspect-ratio: 410 / 430;
+    object-fit: cover;
+    object-position: center 20%;
+}
+.portfolio-disc{
+    font-size: 14px;
+    line-height: 1.6;
+    letter-spacing: 0px;
 }
