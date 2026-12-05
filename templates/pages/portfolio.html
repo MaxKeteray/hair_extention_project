@@ -1,0 +1,64 @@
+{% extends 'base.html' %}
+
+{% load static %}
+{% block content %}
+    <link rel="stylesheet" href="{% static 'css/buttons.css' %}">
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    <link rel="stylesheet" href="{% static 'css/portfolio.css' %}">
+    <section class="section-portfolio">
+        <div class="container">
+            <div class="hero-portfolio">
+                <span class="base-text-span">THE PORTFOLIO</span>
+                <h2 class="base-h2">Beautifully blended.<br>Unmistakably you.</h2>
+                <span class="portfolio-text-span">Real transformations, thoughtfully tailored. Explore a few of my favourite blends, from subtle fullness to statement length.</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-buttons">
+        <div class="container">
+            <div class="portfolio-buttons">
+                <button class="portfolio-button">All work</button>
+                <button class="portfolio-button">Length</button>
+                <button class="portfolio-button">Volume</button>
+                <button class="portfolio-button">Blonde</button>
+                <button class="portfolio-button">Brunette</button>
+                <button class="portfolio-button">Copper</button>
+            </div>
+        </div>
+    </section>
+
+        <section class="section-portfolio-items">
+        <div class="container">            
+            <div class="portfolio-img-grid">
+                <div class="portfolio-item">
+                    <img class="portfolio-img" src="{% static 'img/portfolio-img1.jpg' %}" alt="portfolio-img1">
+                    <h2 class="portfolio-disc-h2">Espresso silk  ↗</h2>
+                    <span class="portfolio-discription">Tape-in extensions · 20 inches</span>
+                </div>
+                <div class="portfolio-item">
+                    <img class="portfolio-img" src="{% static 'img/portfolio-img2.jpg' %}" alt="portfolio-img2">
+                    <h2 class="portfolio-disc-h2">Champagne blonde  ↗</h2>
+                    <span class="portfolio-discription">Keratin bonds · 22 inches</span>
+                </div>
+                <div class="portfolio-item">                        
+                    <img class="portfolio-img" src="{% static 'img/portfolio-img3.jpg' %}" alt="portfolio-img3">
+                    <h2 class="portfolio-disc-h2">Soft dimension  ↗</h2>
+                    <span class="portfolio-discription">Volume enhancement · 18 inches</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-portfolio section--sand">
+        <div class="container">
+            <div class="book-block">
+                <span class="base-text-span">YOUR TRANSFORMATION, NEXT</span>
+                <h2 class="base-h2">Let’s create your own before & after.</h2>
+                <span class="book-text-span">A personal consultation is the first step to hair that feels like you.</span>
+                <a class="book-button" href="#">Book a consultation</a>
+            </div>
+        </div>
+    </section>
+
+{% endblock %}

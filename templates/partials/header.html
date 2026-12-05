@@ -9,8 +9,8 @@
             <span>Меню ☰</span>
         </button>
         <nav class="site-nav" aria-label="Головна навігація">
-            <a class="header-elem" href="#">Головна</a>
-            <a class="header-elem" href="#">Портфоліо</a>
+            <a class="header-elem" href="{% url 'home' %}">Головна</a>
+            <a class="header-elem" href="{% url 'portfolio' %}">Портфоліо</a>
             <a class="header-elem" href="#">Про мене</a>
             <a class="header-elem" href="#">Послуги</a>
         </nav>
@@ -19,8 +19,8 @@
     <div class="menu-overlay"></div>
     <div class="mobile-menu" id="drawer" >
         <nav aria-label="Мобільне меню">
-            <a class="menu-elem" href="#">Головна</a>
-            <a class="menu-elem" href="#">Портфоліо</a>
+            <a class="menu-elem" href="{% url 'home' %}">Головна</a>
+            <a class="menu-elem" href="{% url 'portfolio' %}">Портфоліо</a>
             <a class="menu-elem" href="#">Про мене</a>
             <a class="menu-elem" href="#">Послуги</a>
         </nav>
