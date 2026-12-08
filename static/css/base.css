@@ -54,12 +54,25 @@ main {
     padding-inline: var(--gutter);
 }
 
-.section {
+.section-base {
     padding-block: 80px;
 }
-.section--sand{
+.section-add {
+    padding: 72px 80px;
+}
+.section-sec {
+    padding-top: 0px;
+    padding-bottom: 72px;
+    padding-left: 80px;
+    padding-right: 80px;
+}
+.section-base--sand,
+.section-add--sand,
+.section-sec--sand
+{
     background-color: var(--color-sand);
 }
+ 
 .base-text-span{
     font-size: 10px;
     line-height: 1.6;
@@ -69,7 +82,15 @@ main {
 .base-h2{
     font-family: var(--font-heading);
     font-size: 52px;
-    line-height: 1.08;
+    line-height: 1.1;
+    letter-spacing: 0px;
+    font-weight: 300;
+    margin: 0;
+}
+.base-h2-big {
+    font-family: var(--font-heading);
+    font-size: 72px;
+    line-height: 1.1;
     letter-spacing: 0px;
     font-weight: 300;
     margin: 0;

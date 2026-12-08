@@ -1,0 +1,157 @@
+
+.hero-about-span{
+    font-size: 15px;
+    line-height: 1.6;
+    letter-spacing: 0px;
+    color: var(--color-taupe);
+}
+.hero-about{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.meet-block {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.meet-image {
+    flex: 0 1 560px;
+    min-width: 0;
+}
+
+.meet-img {
+    width: 100%;
+    display: block;
+    aspect-ratio: 560 / 650;
+    object-fit: cover;
+}
+
+.meet-text {
+    flex: 1;
+    min-width: 0;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.meet-h2{
+    font-family: var(--font-heading);
+    font-size: 50px;
+    font-weight: 300;
+    line-height: 1.1;
+    letter-spacing: 0;
+    margin: 0;
+}
+.meet-span{
+    font-size: 16px;
+    line-height: 1.6;
+    letter-spacing: 0;
+    color: var(--color-taupe);
+}
+.meet-name{
+    font-family: var(--font-heading);
+    font-size: 36px;
+    font-weight: 300;
+    line-height: 1.1;
+    letter-spacing: 0;
+    margin: 0;
+}
+.rules-text{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.rules-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+}
+.rules-item{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.rule-number{
+    font-size: 13px;
+    color: var(--color-taupe);
+    line-height: 1.6;
+    letter-spacing: 0px;   
+}
+.rule-h2{
+    margin: 0px;
+    font-family: var(--font-heading);
+    color: var(--color-espresso);
+    font-weight: 300;
+    font-size: 30px;
+    line-height: 1.1;
+    letter-spacing: 0;
+}
+.rule-text{
+    font-size: 15px;
+    color: var(--color-taupe);
+    line-height: 1.6;
+    letter-spacing: 0;
+}
+
+.diploma-block{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.diploma-grid{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 24px;
+}
+.diploma-item{
+    border: 1px solid var(--color-border);
+    padding: 24px;
+    display: flex;
+    align-items: baseline;
+}
+.diploma-year{
+    flex: 0 0 110px;
+    align-self: top;
+    font-family: var(--font-heading);
+    color: var(--color-espresso);
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: 0;
+}
+.diploma-info{
+    flex: 1;
+    min-width: 0%;
+    gap: 6px;
+}
+.diploma-h2{
+    margin: 0px;
+    font-family: var(--font-heading);
+    color: var(--color-espresso);
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: 0;
+}
+.diploma-text{
+    font-size: 14px;
+    color: var(--color-taupe);
+    line-height: 1.6;
+    letter-spacing: 0;
+}
+
+.consultation{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.consultation-span{
+    font-size: 15px;
+    color: var(--color-taupe);
+    line-height: 1.6;
+    letter-spacing: 0;
+}

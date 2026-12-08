@@ -1,0 +1,109 @@
+{% extends 'base.html' %}
+
+{% load static %}
+{% block content %}
+    <link rel="stylesheet" href="{% static 'css/buttons.css' %}">
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    <link rel="stylesheet" href="{% static 'css/about.css' %}">
+
+    <section class="section-add">
+        <div class="container">   
+            <div class="hero-about">
+                <span class="base-text-span">MEET YOUR SPECIALIST</span>
+                <h2 class="base-h2-big">A personal approach<br>to beautiful hair.</h2>
+                <span class="hero-about-span">Sofia Bennett · Hair extension specialist & founder of Élan</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-sec">
+        <div class="container">
+            <div class="meet-block">
+                <div class="meet-image">
+                    <img class="meet-img" src="{% static 'img/bio-img.jpg' %}" alt="bio-img">
+                </div>
+                <div class="meet-text">
+                    <span class="base-text-span">HELLO, I’M SOFIA</span>
+                    <h2 class="meet-h2" >Confidence is always <br>the finishing touch.</h2>
+                    <span class="meet-span">My love of hair began with one simple idea: when you feel good about your hair, 
+                        you carry yourself differently. For more than a decade, I’ve helped women discover that feeling.</span>
+                    <span class="meet-span">After training in advanced extension methods and working in leading London salons, 
+                        I created Élan — a quiet, welcoming space where your appointment is truly yours.</span>
+                    <span class="meet-span">I specialise in discreet bonds, seamless colour matching and healthy, wearable results. 
+                        No rushed appointments. No one-size-fits-all approach. Just thoughtful craftsmanship and honest advice.</span>
+                    <h2 class="meet-name">Sofia</h2>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-add section-add--sand">
+        <div class="container">
+            <div class="rules-text">
+                <span class="base-text-span">THE ÉLAN APPROACH</span>
+                <h2 class="base-h2">Considered in every detail.</h2>
+                <div class="rules-grid">
+                    <div class="rules-item">
+                        <span class="rule-number">01</span>
+                        <h2 class="rule-h2">Your hair comes first</h2>
+                        <span class="rule-text">Hair health guides every recommendation, method and maintenance plan.</span>
+                    </div>
+
+                    <div class="rules-item">
+                        <span class="rule-number">02</span>
+                        <h2 class="rule-h2">The invisible difference</h2>
+                        <span class="rule-text">Meticulous placement and a bespoke colour blend make all the difference.</span>
+                    </div>
+
+                    <div class="rules-item">
+                        <span class="rule-number">03</span>
+                        <h2 class="rule-h2">Care beyond the chair</h2>
+                        <span class="rule-text">Leave with personalised aftercare and ongoing support between visits.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-add">
+        <div class="container">
+            <div class="diploma-block">
+                <span class="base-text-span">EXPERIENCE & EDUCATION</span>
+                <h2 class="base-h2">Expert hands. Ongoing learning.</h2>
+                <div class="diploma-grid">
+                    <div class="diploma-item">  
+                        <time class="diploma-year">2015</time>
+                        <div class="diploma-info">
+                            <h2 class="diploma-h2">Professional hairdressing diploma</h2>
+                            <span class="diploma-text">Level 3 qualification · London</span>
+                        </div>
+                    </div>
+                    <div class="diploma-item">
+                        <time class="diploma-year">2018</time>
+                        <div class="diploma-info"> 
+                            <h2 class="diploma-h2">Advanced extension certification</h2>
+                            <span class="diploma-text">Keratin bonds, tape-in and nano-ring methods</span>
+                        </div>
+                    </div>
+                    <div class="diploma-item">
+                        <time class="diploma-year">2023</time>
+                        <div class="diploma-info">
+                            <h2 class="diploma-h2">Advanced colour & blend training</h2>
+                            <span class="diploma-text">Specialist colour matching and corrective placement</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-add section-add--sand">
+        <div class="container">
+            <div class="consultation">
+                <h2 class="base-h2">Good hair starts with a conversation.</h2>
+                <span class="consultation-span">Tell me what you’re dreaming of. We’ll find the right approach together.</span>
+                <a class="book-button" href="#">Meet me for a consultation</a>
+            </div>
+        </div>
+    </section>
+{% endblock %}

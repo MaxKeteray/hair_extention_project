@@ -1,9 +1,4 @@
-.section-portfolio{
-    padding: 72px;
-}
-.section-portfolio--sand{
-    background-color: var(--color-sand);
-}
+
 .hero-portfolio{
     display: flex;
     flex-direction: column;
@@ -12,10 +7,7 @@
 .section-buttons{
     padding-bottom: 24px;
 }
-.section-portfolio-items{
-    padding-top: 0px;
-    padding-bottom: 72px;
-}
+
 .portfolio-text-span{
     font-size: 17px;
     line-height: 1.6;

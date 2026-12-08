@@ -4,7 +4,7 @@
 {% block content %}
     <link rel="stylesheet" href="{% static 'css/home.css' %}">
     <link rel="stylesheet" href="{% static 'css/buttons.css' %}">
-    <!-- HERO: на всю ширину, без контейнера (фото до правого краю) -->
+
     <div class="hero-block">
         <div class="hero-text">
             <span class="base-text-span">LONDON · PRIVATE HAIR EXTENSION STUDIO</span>
@@ -18,7 +18,7 @@
         </div>
     </div>
 
-    <!-- СМУЖКА ПЕРЕВАГ: фон на зовнішньому шарі, вміст у контейнері -->
+
     <div class="under-hero">
         <div class="container under-hero-inner">
             <span>—  100% premium human hair</span>
@@ -27,8 +27,8 @@
         </div>
     </div>
 
-    <!-- ПОСЛУГИ -->
-    <section class="section">
+
+    <section class="section-base">
         <div class="container">
             <div class="services-block">
                 <span class="base-text-span">THE ART OF A PERFECT BLEND</span>
@@ -58,7 +58,7 @@
         </div>
     </section>
 
-    <section class="section section--sand">
+    <section class="section-base section-base--sand">
         <div class="container">
             <div class="portfolio-block">
                 <span class="base-text-span">REAL HAIR. BEAUTIFUL POSSIBILITIES.</span>
@@ -83,11 +83,11 @@
     </section>
 
     
-    <section class="section">
+    <section class="section-base">
         <div class="container">
             <div class="bio-block">
                 <div class="bio-image">
-                    <img class="bio-img" src="{% static 'img/bio-img.jpg' %}" alt="logo">
+                    <img class="bio-img" src="{% static 'img/bio-img.jpg' %}" alt="bio-img">
                 </div>
                 <div class="bio-text">
                     <span class="base-text-span">YOUR HAIR, IN CARING HANDS</span>
@@ -95,13 +95,13 @@
                     <span class="bio-span">I’m Sofia Bennett, a hair extension specialist with over 10 years of experience.
                         I believe the most beautiful extensions are the ones nobody knows you’re wearing.</span>
                     <span class="bio-span">Every appointment is personal, unhurried and designed around your hair, your lifestyle and your confidence.</span>
-                    <a class="block-explore" href="#">Meet your specialist  →</a>
+                    <a class="block-explore" href="{% url 'about' %}">Meet your specialist  →</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="section section--sand">
+    <section class="section-base section-base--sand">
         <div class="container">
             <div class="reviews-block">
                 <span class="base-text-span">KIND WORDS</span>
@@ -113,7 +113,7 @@
         </div>
     </section>
 
-    <section class="section">
+    <section class="section-base">
         <div class="container">
             <div class="motivating-block">
                 <div class="motivating-text">
