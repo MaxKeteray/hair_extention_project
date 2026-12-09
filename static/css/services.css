@@ -1,0 +1,125 @@
+.services-hero-span{
+    font-size: 17px;
+    color: var(--color-taupe);
+    line-height: 1.6;
+    letter-spacing: 0;
+}
+.services-hero{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.services-block{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.services-grid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 24px;
+}
+.services-item{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    border: 1px solid var(--color-border);
+    padding: 32px;
+}
+.duration-serv{
+    font-size: 10px;
+    color: var(--color-taupe);
+    line-height: 1.6;
+    letter-spacing: 2px;
+}
+.service-h2{
+    font-family: var(--font-heading);
+    font-size: 38px;
+    line-height: 1.1;
+    letter-spacing: 0px;
+    color: var(--color-espresso);
+    margin: 0px;
+    font-weight: 400;
+}
+.service-disc{
+    font-size: 15px;
+    line-height: 1.6;
+    letter-spacing: 0px;
+    color: var(--color-taupe);
+}
+.service-price{
+    font-family: var(--font-heading);
+    font-size: 28px;
+    line-height: 1.1;
+    letter-spacing: 0px;
+    color: var(--color-espresso);
+    margin: 0px;
+    font-weight: 400;
+}
+.service-text-span{
+    font-size: 12px;
+    line-height: 1.6;
+    letter-spacing: 0px;
+    color: var(--color-taupe);
+}
+.steps-block{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.steps-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+
+}
+.step-item{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.step-name{
+    font-family: var(--font-heading);
+    color: var(--color-espresso);
+    font-size: 30px;
+    line-height: 1.1;
+    letter-spacing: 0px;
+    margin: 0px;
+    font-weight: 400;
+}
+.step-span{
+    font-size: 15px;
+    line-height: 1.6;
+    letter-spacing: 0px;
+    color: var(--color-taupe);
+}
+.qaa-block{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.qaa-grid{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 24px;
+}
+.qaa-item{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+.question-name{
+    color: var(--color-espresso);
+    font-family: var(--font-heading);
+    font-size: 26px;
+    line-height: 1.1;
+    letter-spacing: 0px;
+}
+.qaa-span{
+    font-size: 15px;
+    line-height: 1.6;
+    letter-spacing: 0px;
+    color: var(--color-taupe);
+}

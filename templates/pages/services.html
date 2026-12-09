@@ -1,0 +1,110 @@
+{% extends 'base.html' %}
+
+{% load static %}
+{% block content %}
+    <link rel="stylesheet" href="{% static 'css/buttons.css' %}">
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    <link rel="stylesheet" href="{% static 'css/services.css' %}">
+
+    <section class="section-add">
+        <div class="container">
+            <div class="services-hero">
+                <span class="base-text-span">SERVICES & INVESTMENT</span>
+                <h2 class="base-h2-big">Your hair goals,<br>beautifully considered.</h2>
+                <span class="services-hero-span">Bespoke techniques, premium hair and care that goes beyond the appointment. Not sure where to start? Let’s talk.</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-sec">
+        <div class="container">
+            <div class="services-block">
+                <div class="services-grid">
+                    <div class="services-item">
+                        <span class="duration-serv">01 / 30 MINUTES</span>
+                        <h2 class="service-h2">Personal consultation</h2>
+                        <span class="service-disc">Your hair, your goals, your perfect method. Includes a hair assessment, 
+                            colour match and personalised quote.</span>
+                        <h2 class="service-price">Complimentary</h2>
+                        <span class="service-text-span">A thoughtful first step · No obligation</span>
+                        <a class="book-button" href="#">Записатись на консультацію</a>
+                    </div>
+                    <div class="services-item">
+                        <span class="duration-serv">02 / 2–3 HOURS</span>
+                        <h2 class="service-h2">Invisible extensions</h2>
+                        <span class="service-disc">Beautifully discreet keratin bonds for natural movement, lasting length and a seamless finish.</span>
+                        <h2 class="service-price">From £350</h2>
+                        <span class="service-text-span">Premium hair quoted separately</span>
+                        <a class="book-button" href="#">Записатись на консультацію</a>
+                    </div>
+                    <div class="services-item">
+                        <span class="duration-serv">05 / 1.5–2 HOURS</span>
+                        <h2 class="service-h2">Maintenance & refit</h2>
+                        <span class="service-disc">Gentle removal and expert repositioning, 
+                            with a check-in on your natural hair and extension condition.</span>
+                        <h2 class="service-price">From £120</h2>
+                        <span class="service-text-span">Recommended every 6–8 weeks</span>
+                        <a class="book-button" href="#">Записатись на консультацію</a>
+                    </div>
+                    <div class="services-item">
+                        <span class="duration-serv">06 / 45–60 MINUTES</span>
+                        <h2 class="service-h2">Removal & aftercare</h2>
+                        <span class="service-disc">Professional removal with a restorative cleanse, conditioning treatment and personalised aftercare advice.</span>
+                        <h2 class="service-price">From £60</h2>
+                        <span class="service-text-span">Safe removal protects your natural hair</span>
+                        <a class="book-button" href="#">Записатись на консультацію</a>
+                    </div>
+                </div>
+                <span class="services-span">Prices are a guide. Your final quote depends on method, hair length and the amount of hair required. 
+                    All costs are agreed before treatment.</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-add section-add--sand">
+        <div class="container">
+            <div class="steps-block">
+                <span class="base-text-span">A LITTLE CLARITY BEFORE YOU BOOK</span>
+                <h2 class="base-h2">From first hello to your perfect blend.</h2>
+                <div class="steps-grid">
+                    <div class="step-item">
+                        <span class="step-name">01 · Consult</span>
+                        <span class="step-span">We discuss your goals, assess your hair and choose the most suitable method.</span>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-name">02 · Create</span>
+                        <span class="step-span">Your hair is colour-matched, placed and styled with meticulous attention.</span>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-name">03 · Care</span>
+                        <span class="step-span">Your personal care routine and maintenance schedule keep everything beautiful.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section class="section-add">
+        <div class="container">
+            <div class="qaa-block">
+                <span class="base-text-span">GOOD TO KNOW</span>
+                <h2 class="base-h2">Your questions, answered.</h2>
+                <div class="qaa-grid">
+                    <div class="qaa-item">
+                        <span class="question-name">Will extensions damage my hair?</span>
+                        <span class="qaa-span">Correct application, thoughtful method selection and regular maintenance help protect your natural hair. 
+                            We assess suitability at your consultation.</span>
+                    </div>
+                    <div class="qaa-item">
+                        <span class="question-name">How long will my extensions last?</span>
+                        <span class="qaa-span">This depends on the method and your aftercare. Maintenance is usually every 6–8 weeks; premium hair can be reused where appropriate.</span>
+                    </div>
+                    <div class="qaa-item">
+                        <span class="question-name">Is my appointment instantly confirmed?</span>
+                        <span class="qaa-span">No. Online bookings are appointment requests. Sofia checks suitability and availability, then contacts you personally to confirm.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock %}

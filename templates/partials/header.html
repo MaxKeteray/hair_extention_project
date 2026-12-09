@@ -2,8 +2,8 @@
     <header class="site-header"> 
         <link rel="stylesheet" href="{% static 'css/buttons.css' %}">
         <div class="logo-container">
-            <a class="site-logo" href ="#">ADEL'S</a>
-            <a class="site-sub-logo" href ="#">LUXURY HAIR</a>
+            <a class="site-logo" href ="{% url 'home'%}">ADEL'S</a>
+            <a class="site-sub-logo" href ="{% url 'home'%}">LUXURY HAIR</a>
         </div>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="drawer">
             <span>Меню ☰</span>
@@ -12,18 +12,18 @@
             <a class="header-elem" href="{% url 'home' %}">Головна</a>
             <a class="header-elem" href="{% url 'portfolio' %}">Портфоліо</a>
             <a class="header-elem" href="{% url 'about' %}">Про мене</a>
-            <a class="header-elem" href="#">Послуги</a>
+            <a class="header-elem" href="{% url 'services' %}">Послуги</a>
         </nav>
-        <a class="book-button" href="#">Забронювати</a>
+        <a class="book-button" href="#">Записатись</a>
     </header>
     <div class="menu-overlay"></div>
     <div class="mobile-menu" id="drawer" >
         <nav aria-label="Мобільне меню">
             <a class="menu-elem" href="{% url 'home' %}">Головна</a>
             <a class="menu-elem" href="{% url 'portfolio' %}">Портфоліо</a>
-            <a class="menu-elem" href="#">Про мене</a>
-            <a class="menu-elem" href="#">Послуги</a>
+            <a class="menu-elem" href="{% url 'about' %}">Про мене</a>
+            <a class="menu-elem" href="{% url 'services' %}">Послуги</a>
         </nav>
 
-    <a class="book-menu" href="#">Забронювати</a>
+    <a class="book-menu" href="#">Записатись</a>
     </div>
