@@ -14,7 +14,7 @@
             <a class="header-elem" href="{% url 'about' %}">Про мене</a>
             <a class="header-elem" href="{% url 'services' %}">Послуги</a>
         </nav>
-        <a class="book-button" href="#">Записатись</a>
+        <a class="book-button" href="{% url 'booking'%}">Записатись</a>
     </header>
     <div class="menu-overlay"></div>
     <div class="mobile-menu" id="drawer" >
@@ -25,5 +25,5 @@
             <a class="menu-elem" href="{% url 'services' %}">Послуги</a>
         </nav>
 
-    <a class="book-menu" href="#">Записатись</a>
+    <a class="book-menu" href="{% url 'booking'%}">Записатись</a>
     </div>

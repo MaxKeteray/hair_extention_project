@@ -1,0 +1,160 @@
+.section-book{
+        padding-top: 64px;
+        padding-bottom: 64px;
+        padding-left: 80px;
+         padding-right: 80px;
+}
+.book-hero-block{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.booking-h2{
+    font-family: var(--font-heading);
+    color: var(--color-espresso);
+    font-size: 68px;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: 0px;
+    margin: 0px;
+}
+.book-hero-span{
+    color: var(--color-taupe);
+    font-size: 17px;
+    line-height: 1.6;
+    letter-spacing: 0px;
+}
+.attention-space{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px;
+    background-color: var(--color-sand);
+}
+
+.section-book-sec{
+    padding-bottom: 64px;
+    padding-left: 80px;
+    padding-right: 80px;
+}
+.booking-block{
+    display: grid;
+    grid-template-columns: 1fr 432px;
+    gap: 48px;
+    align-items: start;
+    
+}
+.booking-details{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    min-width: 0;
+}
+.booking-choice{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.choice-legend {
+    margin: 0px;
+    font-family: var(--font-heading);
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: 0px;
+}
+
+.choice-group {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.choice {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 18px;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-ivory);
+    cursor: pointer;
+    transition: background-color 0.4s, border-color 0.4s;
+}
+
+.choice:has(.choice-input:checked) {
+    background-color: var(--color-sand);
+    border-color: var(--color-espresso);
+}
+
+.choice-input {
+    appearance: none;
+    flex: 0 0 14px;
+    width: 14px;
+    height: 14px;
+    margin: 0;
+    border: 1.5px solid var(--color-espresso);
+    border-radius: 50%;
+}
+
+.choice-input:checked {
+    background-color: var(--color-espresso);
+}
+
+.choice-body {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.choice-title {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.choice-meta {
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--color-taupe);
+}
+
+
+
+
+
+
+.choice-results{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: var(--color-sand);
+    padding: 32px;
+}
+.choice-re-h2{
+    margin: 0px;
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 1.1;
+}
+.choice-re-span{
+    font-size: 14px;
+    line-height: 1.6;
+}
+.choice-re-box{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.choice-re-info{
+    font-size: 13px;
+    letter-spacing: 1.6;
+    color: var(--color-taupe);
+}
+.choice-re-pay{
+    font-size: 11px;
+    line-height: 1.6;
+    color: var(--color-taupe);
+}

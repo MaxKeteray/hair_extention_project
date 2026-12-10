@@ -1,0 +1,110 @@
+{% extends 'base.html' %}
+
+{% load static %}
+{% block content %}
+    <link rel="stylesheet" href="{% static 'css/buttons.css' %}">
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    <link rel="stylesheet" href="{% static 'css/booking.css' %}">
+    
+
+    <section class="section-book">
+        <div class="container">
+            <div class="book-hero-block">
+                <span class="base-text-span">A LITTLE TIME, JUST FOR YOU</span>
+                <h2 class="booking-h2">Your beautiful hair<br>journey starts here.</h2>
+                <span class="book-hero-span">Choose your service and preferred time. I’ll be in touch personally to confirm your appointment.</span>
+                <div class="attention-space">
+                    <span class="attention-head">Appointments require specialist approval</span>
+                    <span class="attention-disc">Submitting a request does not confirm your appointment. 
+                        Please wait for a confirmation by phone or text before visiting.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section class="section-book-sec">
+        <div class="container">
+            <div class="booking-block">
+                <div class="booking-details">
+                    <div class="booking-choice">
+                        <h2 class="choice-legend">01  /  Select your service</h2>
+                        <fieldset class="choice-group">
+                            <label class="choice">
+                                <input class="choice-input" type="radio" name="service" value="consultation"
+                                    data-title="Personal consultation" data-price="£0" checked>
+                                <span class="choice-body">
+                                    <span class="choice-title">Personal consultation</span>
+                                    <span class="choice-meta">30 min · Complimentary</span>
+                                </span>
+                            </label>
+
+                            <label class="choice">
+                                <input class="choice-input" type="radio" name="service" value="invisible"
+                                    data-title="Invisible extensions" data-price="£350">
+                                <span class="choice-body">
+                                    <span class="choice-title">Invisible extensions</span>
+                                    <span class="choice-meta">2–3 hr · From £350</span>
+                                </span>
+                            </label>
+
+                            <label class="choice">
+                                <input class="choice-input" type="radio" name="service" value="volume"
+                                    data-title="Volume enhancement" data-price="£180">
+                                <span class="choice-body">
+                                    <span class="choice-title">Volume enhancement</span>
+                                    <span class="choice-meta">1–2 hr · From £180</span>
+                                </span>
+                            </label>
+
+                            <label class="choice">
+                                <input class="choice-input" type="radio" name="service" value="maintenance"
+                                    data-title="Maintenance or removal" data-price="£60">
+                                <span class="choice-body">
+                                    <span class="choice-title">Maintenance or removal</span>
+                                    <span class="choice-meta">45 min–2 hr · From £60</span>
+                                </span>
+                            </label>
+                        </fieldset>
+                    </div>
+
+                    <div class="calendar-block">
+                        <h2 class="choice-legend">02  /  Choose a date & time</h2>
+                            <div class="datetime">
+                                {% include 'components/calendar.html' %}
+                                <div class="slots">
+                                    {% include 'components/slots.html' %}
+                                    
+                                </div>
+                            </div>
+                    </div>
+                </div>
+
+                <div class="choice-results">
+                    <span class="base-text-span">YOUR REQUEST</span>
+                    <h2 class="choice-re-h2">A little closer to<br>your perfect hair.</h2>
+                    <span class="choice-re-box">
+                        <span class="base-text-span">SERVICE</span>
+                        <span class="choice-re-span">Personal consultation</span>
+                    </span>
+                    <span class="choice-re-box">
+                        <span class="base-text-span">WHEN</span>
+                        <span class="choice-re-span">Thursday, 18 June 2026<br>10:00–10:30 · London time</span>
+                    </span>
+                    <span class="choice-re-box">
+                        <span class="base-text-span">WHERE</span>
+                        <span class="choice-re-span">Élan Private Studio<br>24 Willow Lane, London W1</span>
+                    </span>
+                    <span class="choice-re-box">
+                        <span class="base-text-span">INVESTMENT</span>
+                        <span class="choice-re-span">Complimentary</span>
+                    </span>
+                    <span class="choice-re-span">Awaiting specialist approval</span>
+                    <span class="choice-re-info">This is a request, not a confirmed booking. Sofia will contact you by phone or text to confirm.</span>
+                    <a class="book-button"href="#">Request appointment</a>
+                    <span class="choice-re-pay">No payment is required to send your request.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+{% endblock %}

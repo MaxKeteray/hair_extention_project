@@ -1,0 +1,113 @@
+
+.datetime {
+    display: grid;
+    grid-template-columns: 440px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+
+.slots {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+.slots-head {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.slots-date {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.1;
+    color: var(--color-espresso);
+}
+
+.slots-zone,
+.slots-note,
+.slots-empty {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--color-taupe);
+}
+
+
+.slots-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 12px;
+}
+
+.slots-empty {
+    grid-column: 1 / -1;
+}
+
+
+.slot {
+    position: relative;
+    display: block;
+}
+
+.slot-input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.slot-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-ivory);
+    font-size: 14px;
+    color: var(--color-espresso);
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.slot-input:hover:not(:disabled)+.slot-label {
+    background-color: var(--color-sand);
+}
+
+
+.slot-input:checked+.slot-label,
+.slot-input:checked:hover+.slot-label {
+    background-color: var(--color-espresso);
+    border-color: var(--color-espresso);
+    color: var(--color-ivory);
+}
+
+.slot-input:disabled {
+    cursor: not-allowed;
+}
+
+.slot-input:disabled+.slot-label {
+    color: var(--color-taupe);
+    opacity: 0.5;
+    text-decoration: line-through;
+}
+
+
+.slot-input:focus-visible+.slot-label {
+    outline: 2px solid var(--color-espresso);
+    outline-offset: 4px;
+}
+
+
+@media (max-width: 900px) {
+    .datetime {
+        grid-template-columns: 1fr;
+    }
+}
