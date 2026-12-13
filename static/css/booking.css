@@ -118,6 +118,7 @@
     font-size: 12px;
     line-height: 1.6;
     color: var(--color-taupe);
+    margin: 0px;
 }
 
 
@@ -142,6 +143,7 @@
 .choice-re-span{
     font-size: 14px;
     line-height: 1.6;
+    margin: 0px;
 }
 .choice-re-box{
     display: flex;
@@ -157,4 +159,19 @@
     font-size: 11px;
     line-height: 1.6;
     color: var(--color-taupe);
+}
+.request-button{
+        background-color: var(--color-espresso);
+        font-family: var(--font-body);
+        text-decoration: none;
+        color: var(--color-ivory);
+        padding: 16px 24px;
+        border-radius: 3px;
+        align-self: flex-start;
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 1.55;
+        letter-spacing: 0;
+        margin-top: auto;
+        border: 0px;
 }
