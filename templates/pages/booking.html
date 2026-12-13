@@ -29,14 +29,14 @@
                 <div class="booking-block">
                     <div class="booking-details">
                         <div class="booking-choice">
-                            <h2 class="choice-legend">01  /  Оберіть послугу</h2>
+                            <h2 class="choice-legend">01  /  Обираємо послугу</h2>
                             <fieldset class="choice-group">
                                 <label class="choice">
                                     <input class="choice-input" type="radio" name="service" value="consultation"
                                         data-title="Персональна консультація" data-price="Безкоштовно" checked>
                                     <span class="choice-body">
-                                        <dt class="choice-title">Персональна консультація</dt>
-                                        <dd class="choice-meta">30 хв. · Безкоштовно</dd>
+                                        <span class="choice-title">Персональна консультація</span>
+                                        <span class="choice-meta">30 хв. · Безкоштовно</span>
                                     </span>
                                 </label>
 
@@ -44,17 +44,17 @@
                                     <input class="choice-input" type="radio" name="service" value="invisible"
                                         data-title="Невидиме нарощення" data-price="Від 350₴">
                                     <span class="choice-body">
-                                        <dt class="choice-title">Невидиме нарощення</dt>
-                                        <dd class="choice-meta">2–3 г. · від 350₴</dd>
+                                        <span class="choice-title">Невидиме нарощення</span>
+                                        <span class="choice-meta">2–3 г. · від 350₴</span>
                                     </span>
                                 </label>
 
                                 <label class="choice">
                                     <input class="choice-input" type="radio" name="service" value="volume"
-                                        data-title="Збільщення об'єму" data-price="Від 180₴">
+                                        data-title="Збільшення об'єму" data-price="Від 180₴">
                                     <span class="choice-body">
-                                        <dt class="choice-title">Збільщення об'єму</dt>
-                                        <dd class="choice-meta">1–2 г. · Від 180₴</dd>
+                                        <span class="choice-title">Збільшення об'єму</span>
+                                        <span class="choice-meta">1–2 г. · від 180₴</span>
                                     </span>
                                 </label>
 
@@ -62,42 +62,62 @@
                                     <input class="choice-input" type="radio" name="service" value="maintenance"
                                         data-title="Догляд або зняття" data-price="Від 60₴">
                                     <span class="choice-body">
-                                        <dt class="choice-title">Догляд або зняття</dt>
-                                        <dd class="choice-meta">45 хв. –2 г. · Від 60₴</dd>
+                                        <span class="choice-title">Догляд або зняття</span>
+                                        <span class="choice-meta">45 хв. –2 г. · від 60₴</span>
                                     </span>
                                 </label>
                             </fieldset>
                         </div>
 
                         <div class="calendar-block">
-                            <h2 class="choice-legend">02  /  Choose a date & time</h2>
+                            <h2 class="choice-legend">02  /  Обираємо дату & час</h2>
                                 <div class="datetime">
                                     {% include 'components/calendar.html' %}
                                     
                                     {% include 'components/slots.html' %}
                                 </div>
                         </div>
+
+                        <div class="client-info-block">
+                            <h2 class="choice-legend">03  /  Трошки про вас</h2>
+                            <div class="client-info-row">
+                                <label class="form-field">
+                                    <span class="form-field-text">Повне ім'я *</span>
+                                    <input type="text" name="full_name" placeholder="Ваше повне ім'я" required>
+                                </label>
+                                <label class="form-field">
+                                    <span class="form-field-text">Номер телефону *</span>
+                                    <input type="text" name="telephone" placeholder="Ваш номер телефону" required>
+                                </label>
+                            </div>
+                            <span class="client-span">I’ll use your number only to discuss and confirm your appointment.</span>
+                            <label class="form-field">
+                                <span class="form-field-text">Ваша електронна пошта *</span>
+                                <input type="text" name="email_address" placeholder="Ваша електронна пошта" required>
+                            </label>
+                            <span class="client-span">By submitting, you agree to the booking policy and acknowledge the privacy notice.</span>
+                        </div>
                     </div>
 
                     <div class="choice-results">
                         <span class="base-text-span">ВАШ ЗАПИТ</span>
                         <h2 class="choice-re-h2">A little closer to<br>your perfect hair.</h2>
-                        <span class="choice-re-box">
+                        <dl class="choice-re-box">
                             <dt class="base-text-span">ПОСЛУГА</dt>
                             <dd class="choice-re-span" data-summary="service">Оберіть послугу</dd>
-                        </span>
-                        <span class="choice-re-box">
+                        </dl>
+                        <dl class="choice-re-box">
                             <dt class="base-text-span">ЧАС</dt>
                             <dd class="choice-re-span" data-summary="time">Оберіть дату й час, коли вам зручно</dd>
-                        </span>
-                        <span class="choice-re-box">
+                        </dl>
+                        <dl class="choice-re-box">
                             <dt class="base-text-span">АДРЕСА</dt>
                             <dd class="choice-re-span">Adel's Private Studio вул.Степана Потужного 67, Львів</dd>
-                        </span>
-                        <span class="choice-re-box">
+                        </dl>
+                        <dl class="choice-re-box">
                             <dt class="base-text-span">ВАРТІСТЬ</dt>
                             <dd class="choice-re-span" data-summary="price">Безкоштовно</dd>
-                        </span>
+                        </dl>
                         <span class="choice-re-span">Очікування на підтвердження майстрині</span>
                         <span class="choice-re-info">This is a request, not a confirmed booking. Sofia will contact you by phone or text to confirm.</span>
                         <button class="request-button" type="submit">Request appointment</button>
@@ -107,5 +127,6 @@
             </form>
         </div>
     </section>
+
     <script src="{% static 'js/summary.js' %}"></script>
 {% endblock %}

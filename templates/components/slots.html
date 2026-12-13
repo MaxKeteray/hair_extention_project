@@ -1,11 +1,10 @@
 {% load static %}
-{% block content%}
     <link rel="stylesheet" href="{% static 'css/slots.css'%}">
     <div class="slots" data-slots role="group" aria-labelledby="slots-date">
 
         <div class="slots-head">
             <h3 class="slots-date" id="slots-date" data-slots-date>Оберіть дату</h3>
-            <p class="slots-zone">Київський час · BST (UTC+2)</p>
+            <p class="slots-zone">Київський час</p>
         </div>
 
         <div class="slots-list" data-slots-list aria-live="polite">
@@ -14,5 +13,4 @@
 
         <p class="slots-note">Будь ласка, враховуйте, що консультація може займати 30 хвилин</p>
     </div>
-    <script src="{% static 'js/slots.js' %}"></script>
-{% endblock %}
+    <script src="{% static 'js/slots.js' %}" defer></script>

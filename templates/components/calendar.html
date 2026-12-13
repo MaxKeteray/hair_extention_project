@@ -1,5 +1,4 @@
 {% load static %}
-{% block content %}
 
     <link rel="stylesheet" href="{% static 'css/calendar.css' %}">
     
@@ -30,6 +29,4 @@
 
         <input type="hidden" name="date" data-calendar-input>
     </div>
-    <script src="{% static 'js/calendar.js' %}"></script>
-
-{% endblock %}
+    <script src="{% static 'js/calendar.js' %}" defer></script>
