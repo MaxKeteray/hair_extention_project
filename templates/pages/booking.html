@@ -33,7 +33,7 @@
                             <fieldset class="choice-group">
                                 <label class="choice">
                                     <input class="choice-input" type="radio" name="service" value="consultation"
-                                        data-title="Персональна консультація" data-price="Безкоштовно" checked>
+                                        data-title="Персональна консультація" data-price="Безкоштовно" data-duration="30" checked>
                                     <span class="choice-body">
                                         <span class="choice-title">Персональна консультація</span>
                                         <span class="choice-meta">30 хв. · Безкоштовно</span>
@@ -42,7 +42,7 @@
 
                                 <label class="choice">
                                     <input class="choice-input" type="radio" name="service" value="invisible"
-                                        data-title="Невидиме нарощення" data-price="Від 350₴">
+                                        data-title="Невидиме нарощення" data-price="Від 350₴" data-duration="180">
                                     <span class="choice-body">
                                         <span class="choice-title">Невидиме нарощення</span>
                                         <span class="choice-meta">2–3 г. · від 350₴</span>
@@ -51,7 +51,7 @@
 
                                 <label class="choice">
                                     <input class="choice-input" type="radio" name="service" value="volume"
-                                        data-title="Збільшення об'єму" data-price="Від 180₴">
+                                        data-title="Збільшення об'єму" data-price="Від 180₴" data-duration="120">
                                     <span class="choice-body">
                                         <span class="choice-title">Збільшення об'єму</span>
                                         <span class="choice-meta">1–2 г. · від 180₴</span>
@@ -60,7 +60,7 @@
 
                                 <label class="choice">
                                     <input class="choice-input" type="radio" name="service" value="maintenance"
-                                        data-title="Догляд або зняття" data-price="Від 60₴">
+                                        data-title="Догляд або зняття" data-price="Від 60₴" data-duration="120">
                                     <span class="choice-body">
                                         <span class="choice-title">Догляд або зняття</span>
                                         <span class="choice-meta">45 хв. –2 г. · від 60₴</span>
@@ -91,10 +91,16 @@
                                 </label>
                             </div>
                             <span class="client-span">I’ll use your number only to discuss and confirm your appointment.</span>
-                            <label class="form-field">
-                                <span class="form-field-text">Ваша електронна пошта *</span>
-                                <input type="text" name="email_address" placeholder="Ваша електронна пошта" required>
-                            </label>
+                            <div class="client-info-row">
+                                <label class="form-field">
+                                    <span class="form-field-text">Ваша електронна пошта *</span>
+                                    <input type="text" name="email_address" placeholder="Ваша електронна пошта" required>
+                                </label>
+                                <label class="form-field">
+                                        <span class="form-field-text">Інстаграм тег *</span>
+                                        <input type="text" name="telephone" placeholder="Ваш інстаграм тег" required>
+                                </label>
+                            </div>
                             <span class="client-span">By submitting, you agree to the booking policy and acknowledge the privacy notice.</span>
                         </div>
                     </div>
