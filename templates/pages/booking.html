@@ -24,7 +24,7 @@
 
         <section class="section-book-sec">
         <div class="container">
-            <form id="book-form" method="post">
+            <form action="{% url 'requestReceived' %}" id="book-form" method="post">
                 {% csrf_token %}
                 <div class="booking-block">
                     <div class="booking-details">

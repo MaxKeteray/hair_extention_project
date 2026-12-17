@@ -74,14 +74,6 @@
             
             return { time: time, available: !isPast && !overlapsBusy && !exceedsWorkHours};
         });
-        
-        
-
-
-
-
-
-
     }
 
     function renderMessage(text) {
@@ -117,40 +109,42 @@
         list.replaceChildren(...tiles);
     }
 
-    async function onDateChange() {
+    function getCurrentService() {
+        return form.querySelector('input[name="service"]:checked');
+    }
+    function isRequestOutdated(date,serviceValue) {
+            const currentService = getCurrentService();
+            if (!currentService) return true;
+            return dateInput.value !== date || currentService.value !== serviceValue;
+    }
+    async function reloadSlots() {
         const date = dateInput.value;
-        const currentService = form.querySelector('input[name="service"]:checked')
+        if (!date) return;
+        const currentService = getCurrentService();
         if (!currentService) return;
         const value = currentService.value;
         
-        
         const dataMinutes = Number(currentService.dataset.duration);
+        if (!Number.isFinite(dataMinutes) || dataMinutes <= 0) {
+            renderMessage("Не вдалося визначити тривалість послуги.");
+            return;
+        }
         
-
         dateTitle.textContent = formatDate(date);
-        renderMessage("завантаження…");   
-
+        renderMessage("Завантаження…");   
         try {
             const items = await loadSlots(date, dataMinutes);   
-            const currentService = form.querySelector('input[name="service"]:checked')
-            if (!currentService) return;
-            const currentValue = currentService.value;
-            if (dateInput.value !== date || value !== currentValue) return;
+            if (isRequestOutdated(date, value)) return;
             renderSlots(items);
         } catch (error) {
-            const currentService = form.querySelector('input[name="service"]:checked')
-            if (!currentService) return;
-            const currentValue = currentService.value;
-            if (dateInput.value !== date || value !== currentValue) return;
+            if (isRequestOutdated(date, value)) return;
             renderMessage("Не можу завантажити час. Будь ласка, спробуйте ще раз.");  
-            
         }
-
         list.dispatchEvent(new Event("change", { bubbles: true }));
     }
 
-    dateInput.addEventListener("change", onDateChange);
+    dateInput.addEventListener("change", reloadSlots);
     form.querySelectorAll('input[name="service"]').forEach((input) => {
-        input.addEventListener("change", onDateChange);
+        input.addEventListener("change", reloadSlots);
     });
 })();

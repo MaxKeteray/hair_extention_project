@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+
+{% load static %}
+{% block content %} 
+    <link rel="stylesheet" href="{% static 'css/buttons.css' %}">
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    <link rel="stylesheet" href="{% static 'css/requestReceived.css' %}">
+    <link rel="stylesheet" href="{% static 'css/booking.css' %}">
+
+        <section class="section-base">
+        <div class="container">
+                <div class="booking-block">
+                    <div class="final-info">
+                        <span class="base-text-span">REQUEST RECEIVED · EL-260618</span>
+                        <h2 class="booking-h2">Thank you.<br>You’re one step closer.</h2>
+                        <div class="attention-space"><span attention-head>Awaiting Sofia’s approval</span></div>
+                        <span class="received-span">Your appointment is not confirmed yet. 
+                            I’ll review your request and contact you by phone or text within one working day.</span>
+                        <h2 class="received-h2">What happens next?</h2>
+                        <span class="received-q-span">1. I check your preferred time and service.</span>
+                        <span class="received-q-span">2. We discuss any details or questions.</span>
+                        <span class="received-q-span">3. You receive your personal booking confirmation.</span>
+                        <a class= "book-button" href="{% url 'home'%}">Назад на головну сторінку</a>
+                        <span class="down-span">Need to make a change? <br>
+                            <a class="link-item" href="tel:+38000000000">+38000000000</a> <a class="link-item" href="mailto:hello@hello.com">hello@hello.com</a><br>
+                            <a class="link-item" href="https://instagram.com/adel.lux.hair" target="_blank" rel="noopener noreferrer">Instagram ↗</a></span>
+                    </div>
+
+                    <div class="choice-results">
+                        <span class="base-text-span">ВАШ ЗАПИТ</span>          
+                        <span class="choice-re-span" data-summary="service">Оберіть послугу</span>
+
+                        <dl class="choice-re-box">
+                            <dt class="base-text-span">ЗАПЛАНОВАНИЙ ДЕНЬ</dt>
+                            <dd class="choice-re-span" data-summary="time">Оберіть день, коли вам зручно</dd>
+                        </dl>
+                        <dl class="choice-re-box">
+                            <dt class="base-text-span">ЗАПЛАНОВАНИЙ ЧАС</dt>
+                            <dd class="choice-re-span" data-summary="time">Оберіть час, коли вам зручно</dd>
+                        </dl>
+                        <dl class="choice-re-box">
+                            <dt class="base-text-span">АДРЕСА</dt>
+                            <dd class="choice-re-span">Adel's Private Studio вул.Степана Потужного 67, Львів</dd>
+                        </dl>
+                        <dl class="choice-re-box">
+                            <dt class="base-text-span">ВАРТІСТЬ</dt>
+                            <dd class="choice-re-span" data-summary="price">Безкоштовно</dd>
+                        </dl>
+                        <span class="choice-re-info">Будь ласка, очікуйте на підтвердження майстрині. Результат прийде на вашу електронну пошту</span>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+{% endblock %}    

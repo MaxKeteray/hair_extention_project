@@ -8,6 +8,7 @@ urlpatterns = [
     path('portfolio/', include('apps.portfolio.urls')),
     path('about/', include('apps.about.urls')),
     path('services/', include('apps.services.urls')),
-    path('booking/', include('apps.booking.urls'))
+    path('booking/', include('apps.booking.urls')),
+    path('request-received/', include('apps.booking.urls'))
 ]
 
